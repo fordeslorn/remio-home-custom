@@ -1,0 +1,127 @@
+{
+  "name": "forelの主页✨",
+  "favicon": "/icons/favicon.ico",
+  "keywords": "个人主页,个人记录,技术博客,个人生活",
+  "description": "内容随缘，个人主页",
+  "domain": "",
+  "avatarConfig": {
+    "src": "https://avatars.githubusercontent.com/u/159607131?v=4",
+    "size": 150,
+    "round": "full",
+    "style": "glint",
+    "hoverAnimate": "top",
+    "hidden": false,
+    "aloneRight": false
+  },
+  "bgConfig": {
+    "bg": [
+      "/static/compressed-clover.mp4"
+    ],
+    "mbg": "https://s2.loli.net/2024/06/21/59b6eRscAvQWHT1.webp",
+    "audio": null,
+    "bgStyle": "sakura",
+    "blur": "sm",
+    "cardOpacity": 0.1,
+    "carouselGap": 5,
+    "transitionStyle": "default",
+    "transitionTime": 0.7,
+    "carousel": true,
+    "autoAnimate": false
+  },
+  "globalStyle": {
+    "primaryColor": "#229fff",
+    "theme": "dark",
+    "fallback": null,
+    "fonts": null,
+    "weather": true
+  },
+  "layoutConfig": {
+    "gapSize": "md",
+    "style": "vertical",
+    "istTransition": true
+  },
+  "subTitle": "https://v1.hitokoto.cn?c=a&c=b&c=c",
+  "subTitleConfig": {
+    "loading": "none",
+    "typingGap": 10,
+    "style": "default",
+    "desc": "这里是我の主页",
+    "content": "Hello💫",
+    "gapDelay": 0.05,
+    "heart": false,
+    "typing": true,
+    "loopTyping": false,
+    "shadow": false,
+    "typingCursor": true,
+    "showFrom": true
+  },
+  "links": [
+    {
+      "title": "github",
+      "color": "#000000",
+      "url": "https://github.com/fordeslorn",
+      "icon": "github"
+    }
+  ],
+  "sites": [
+    {
+      "icon": "https://cs.kasuie.cc/icons/1419ac35-0a57-4359-bb2f-55a26fc52bd8.png!cover",
+      "title": "Mio 导航",
+      "url": "https://nav.kasuie.cc",
+      "desc": "Mio 网站导航"
+    },
+    {
+      "icon": "https://cs.kasuie.cc/icons/1419ac35-0a57-4359-bb2f-55a26fc52bd8.png!cover",
+      "title": "KASUIEの库",
+      "url": "https://dist.kasuie.cc",
+      "desc": "网盘挂载程序"
+    },
+    {
+      "icon": "https://cs.kasuie.cc/icons/d5570e8a-a826-47be-91b2-f6949b743111.webp!cover",
+      "title": "KASUIEのDocs",
+      "url": "https://docs.kasuie.cc",
+      "desc": "文档服务"
+    },
+    {
+      "icon": "https://cs.kasuie.cc/icons/2ccc4639-8fea-455f-a3b0-ef8073869f2a.jpg",
+      "title": "KASUIEの导航",
+      "url": "https://pixlips.github.io",
+      "desc": "导航页(beta)"
+    }
+  ],
+  "sitesConfig": {
+    "cardStyle": "default",
+    "direction": "col",
+    "modalTitle": null,
+    "modalTips": null,
+    "hidden": false,
+    "hoverBlur": false,
+    "hoverScale": false,
+    "hoverFlip": true,
+    "modal": false
+  },
+  "socialConfig": {
+    "loading": "default",
+    "ripple": true
+  },
+  "sliders": {
+    "title": "技能加点",
+    "color": "#fff",
+    "column": 2,
+    "hidden": true,
+    "data": null
+  },
+  "footer": {
+    "text": "© 2025 By forel",
+    "url": "",
+    "ICP": null,
+    "MPSICP": null,
+    "direction": "col-reverse",
+    "isExternal": false
+  },
+  "resources": {
+    "css": [],
+    "js": [],
+    "bodyHtml": null
+  }
+}
